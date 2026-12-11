@@ -44,7 +44,7 @@ Dyscora does not require administrator privileges. To analyse protected system f
 
 ### Portable
 
-Download `Dyscora-portable-x64.exe` from [GitHub Releases](https://github.com/berlipe55/Dyscora/releases/tag/v1.0.0) and run it. No installation is needed.
+Download `Dyscora-portable-x64.exe` from [GitHub Releases](https://github.com/berlipe55/Dyscora/releases) and run it. No installation is needed.
 
 ## Building from source with BUILD.bat
 
