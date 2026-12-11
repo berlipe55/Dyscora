@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["crates/dyscora-core", "src-tauri"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/your-org/dyscora"
+rust-version = "1.77"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true
