@@ -39,12 +39,12 @@ Dyscora does not require administrator privileges. To analyse protected system f
 
 ### Installer (recommended)
 
-1. Download `Dyscora_<version>_x64_en-US.msi` (or `Dyscora_<version>_x64-setup.exe`) from [GitHub Releases](https://github.com/your-org/dyscora/releases).
+1. Download `Dyscora_<version>_x64_en-US.msi` (or `Dyscora_<version>_x64-setup.exe`) from [GitHub Releases](https://github.com/berlipe55/Dyscora/releases).
 2. Run it and follow the prompts. Uninstall from *Settings > Apps* as with any Windows program.
 
 ### Portable
 
-Download `Dyscora-portable-x64.exe` from [GitHub Releases](https://github.com/your-org/dyscora/releases) and run it. No installation is needed.
+Download `Dyscora-portable-x64.exe` from [GitHub Releases](https://github.com/berlipe55/Dyscora/releases/tag/v1.0.0) and run it. No installation is needed.
 
 ## Building from source with BUILD.bat
 
